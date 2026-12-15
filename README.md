@@ -1,25 +1,33 @@
 <div align="center">
 
-# Sergio Romero
+<img src="https://raw.githubusercontent.com/Sergioromero5127/Sergioromero5127/main/banner.svg" alt="Sergio Romero García · Administrador de sistemas en formación" width="100%">
 
-### Administrador de sistemas en formación · Kubernetes · Automatización
+<br>
 
-**`make todo` y dos entornos de producción-ready en un solo comando.**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectemos-0b3d1e?style=for-the-badge&logo=linkedin&logoColor=2ecc71&labelColor=000000)](https://www.linkedin.com/in/sergio-romero-garc%C3%ADa-980550393/)
+[![Gmail](https://img.shields.io/badge/Gmail-Escr%C3%ADbeme-0b3d1e?style=for-the-badge&logo=gmail&logoColor=2ecc71&labelColor=000000)](mailto:sergioromero5127@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Sergioromero5127-0b3d1e?style=for-the-badge&logo=github&logoColor=2ecc71&labelColor=000000)](https://github.com/Sergioromero5127)
 
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-0b3d1e?style=flat-square&logo=kubernetes&logoColor=2ecc71&labelColor=000000)
+![Kustomize](https://img.shields.io/badge/Kustomize-0b3d1e?style=flat-square&logoColor=2ecc71&labelColor=000000)
+![Make](https://img.shields.io/badge/Make-0b3d1e?style=flat-square&logo=gnu&logoColor=2ecc71&labelColor=000000)
+![Linux](https://img.shields.io/badge/Linux-Ubuntu-0b3d1e?style=flat-square&logo=ubuntu&logoColor=2ecc71&labelColor=000000)
+![Git](https://img.shields.io/badge/Git-0b3d1e?style=flat-square&logo=git&logoColor=2ecc71&labelColor=000000)
+![Nginx](https://img.shields.io/badge/Nginx-0b3d1e?style=flat-square&logo=nginx&logoColor=2ecc71&labelColor=000000)
+
+<br>
+
+**`make todo` y dos entornos desplegados con un solo comando.**
+
+<img src="https://raw.githubusercontent.com/Sergioromero5127/Sergioromero5127/main/divider.svg" alt="" width="100%">
 
 </div>
-
----
 
 ## `$ whoami`
 
 ```console
 sergio@asir:~$ whoami
-Sergio Romero · estudiante de 2.º de Administración de Sistemas Informáticos en Red (ASIR)
+Sergio Romero García · estudiante de 2.º de Administración de Sistemas Informáticos en Red (ASIR)
 
 sergio@asir:~$ ./estado.sh
 [ OK ] Clúster Kubernetes local ............ k3d
@@ -27,6 +35,8 @@ sergio@asir:~$ ./estado.sh
 [ OK ] Manifiestos duplicados .............. ninguno (Kustomize: base + variantes)
 [ OK ] 7 comprobaciones ejecutadas ......... con su salida real documentada
 ```
+
+<div align="center"><img src="https://raw.githubusercontent.com/Sergioromero5127/Sergioromero5127/main/divider.svg" alt="" width="100%"></div>
 
 ## `$ cat stack.txt`
 
@@ -40,6 +50,8 @@ Herramientas que he usado de verdad en mi proyecto final de curso:
 | Servicios | Nginx · `hashicorp/http-echo` |
 | Control de versiones | Git y GitHub: commits por fase y etiqueta de entrega |
 | Entorno de trabajo | Ubuntu sobre WSL2 |
+
+<div align="center"><img src="https://raw.githubusercontent.com/Sergioromero5127/Sergioromero5127/main/divider.svg" alt="" width="100%"></div>
 
 ## `$ ls proyectos/`
 
@@ -55,14 +67,40 @@ Una aplicación de dos servicios (**web** y **catálogo**) desplegada en **desar
 
 - Base con 4 manifiestos, versiones de imagen fijas, requests y limits.
 - Cambios por entorno con parches de Kustomize; la base no se toca.
-- Makefile con `help`, `ver`, `validar`, `deploy`, `test`, `estado`, `borrar` y `todo`.
 - `make validar` detecta errores **antes** de tocar el clúster; `make test` falla si un servicio no responde.
 
-**[→ Ver el proyecto](https://github.com/Sergioromero5127/k8s-/tree/lab-biblioteca/labs/biblioteca)**
+<details>
+<summary><b>▶ Los 8 objetivos del Makefile</b></summary>
 
----
+<br>
+
+| Comando | Qué hace |
+|---|---|
+| `make help` | Muestra la ayuda (objetivo por defecto) |
+| `make ver` | Muestra el YAML final de la variante, sin aplicarlo |
+| `make validar` | Comprueba que todas las variantes se generan sin errores |
+| `make deploy` | Aplica la variante y espera a que los Deployments estén listos |
+| `make test` | Prueba web y catálogo desde un Pod temporal |
+| `make estado` | Deployments y Services de todos los entornos |
+| `make borrar` | Elimina la variante, con su namespace |
+| `make todo` | Ejecuta `validar`, `deploy` y `test` en ese orden |
+
+Se usa así: `make todo ENTORNO=produccion`
+
+</details>
+
+**[→ Ver el proyecto en GitHub](https://github.com/Sergioromero5127/k8s-/tree/lab-biblioteca/labs/biblioteca)**
+
+<div align="center"><img src="https://raw.githubusercontent.com/Sergioromero5127/Sergioromero5127/main/divider.svg" alt="" width="100%"></div>
+
+## `$ ./contacto.sh`
+
+- **LinkedIn:** [Sergio Romero García](https://www.linkedin.com/in/sergio-romero-garc%C3%ADa-980550393/)
+- **Correo:** [sergioromero5127@gmail.com](mailto:sergioromero5127@gmail.com)
 
 <div align="center">
+
+<img src="https://raw.githubusercontent.com/Sergioromero5127/Sergioromero5127/main/divider.svg" alt="" width="100%">
 
 *Hecho con Kustomize, un Makefile y bastantes `kubectl get pods`.*
 
