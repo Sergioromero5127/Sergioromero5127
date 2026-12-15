@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Sergioromero5127/Sergioromero5127/main/banner.svg?v=5" alt="Sergio Romero García · Estudiante de ASIR · Kubernetes, redes, sistemas y ciberseguridad" width="100%">
+<img src="https://raw.githubusercontent.com/Sergioromero5127/Sergioromero5127/main/banner.svg?v=6" alt="Sergio Romero García · Estudiante de ASIR · Kubernetes, redes, sistemas y ciberseguridad" width="100%">
 
 <br><br>
 
