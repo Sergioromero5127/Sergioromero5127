@@ -4,16 +4,16 @@
 
 <br>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectemos-0b3d1e?style=for-the-badge&logo=linkedin&logoColor=2ecc71&labelColor=000000)](https://www.linkedin.com/in/sergio-romero-garc%C3%ADa-980550393/)
-[![Gmail](https://img.shields.io/badge/Gmail-Escr%C3%ADbeme-0b3d1e?style=for-the-badge&logo=gmail&logoColor=2ecc71&labelColor=000000)](mailto:sergioromero5127@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Sergioromero5127-0b3d1e?style=for-the-badge&logo=github&logoColor=2ecc71&labelColor=000000)](https://github.com/Sergioromero5127)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectemos-b45309?style=for-the-badge&logo=linkedin&logoColor=ff9a2e&labelColor=000000)](https://www.linkedin.com/in/sergio-romero-garc%C3%ADa-980550393/)
+[![Gmail](https://img.shields.io/badge/Gmail-Escr%C3%ADbeme-b45309?style=for-the-badge&logo=gmail&logoColor=ff9a2e&labelColor=000000)](mailto:sergioromero5127@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Sergioromero5127-b45309?style=for-the-badge&logo=github&logoColor=ff9a2e&labelColor=000000)](https://github.com/Sergioromero5127)
 
-![Kubernetes](https://img.shields.io/badge/Kubernetes-0b3d1e?style=flat-square&logo=kubernetes&logoColor=2ecc71&labelColor=000000)
-![Kustomize](https://img.shields.io/badge/Kustomize-0b3d1e?style=flat-square&logoColor=2ecc71&labelColor=000000)
-![Make](https://img.shields.io/badge/Make-0b3d1e?style=flat-square&logo=gnu&logoColor=2ecc71&labelColor=000000)
-![Linux](https://img.shields.io/badge/Linux-Ubuntu-0b3d1e?style=flat-square&logo=ubuntu&logoColor=2ecc71&labelColor=000000)
-![Git](https://img.shields.io/badge/Git-0b3d1e?style=flat-square&logo=git&logoColor=2ecc71&labelColor=000000)
-![Nginx](https://img.shields.io/badge/Nginx-0b3d1e?style=flat-square&logo=nginx&logoColor=2ecc71&labelColor=000000)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-b45309?style=flat-square&logo=kubernetes&logoColor=ff9a2e&labelColor=000000)
+![Kustomize](https://img.shields.io/badge/Kustomize-b45309?style=flat-square&logoColor=ff9a2e&labelColor=000000)
+![Make](https://img.shields.io/badge/Make-b45309?style=flat-square&logo=gnu&logoColor=ff9a2e&labelColor=000000)
+![Linux](https://img.shields.io/badge/Linux-Ubuntu-b45309?style=flat-square&logo=ubuntu&logoColor=ff9a2e&labelColor=000000)
+![Git](https://img.shields.io/badge/Git-b45309?style=flat-square&logo=git&logoColor=ff9a2e&labelColor=000000)
+![Nginx](https://img.shields.io/badge/Nginx-b45309?style=flat-square&logo=nginx&logoColor=ff9a2e&labelColor=000000)
 
 <br>
 
